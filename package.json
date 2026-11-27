@@ -1,0 +1,9 @@
+{
+  "name": "press-ghana",
+  "version": "1.0.0",
+  "description": "Press Ghana news site with a private editor and public comments",
+  "private": true,
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.13" }
+}
